@@ -264,3 +264,9 @@ Do not create GSAP animations in the component’s setup or in a synchronous top
 ### Learn More
 
 - **gsap-react** skill for React-specific patterns (useGSAP, contextSafe).
+
+## House adaptation — how lugas works
+
+- **Cleanup is only proven live.** After wiring GSAP into Vue/Svelte/Nuxt, run the app, navigate away and back (or unmount/remount the component) and confirm no duplicated tweens, leaked ScrollTriggers, or double-speed animations.
+- Watch the animation play in the rendered app at least once before calling it done; framework code that compiles is not proof the motion is right.
+- Report briefly in casual Indonesian: framework pattern used, how cleanup was verified, page path.
